@@ -1,0 +1,15 @@
+
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+
+datasets/
+runs/
+yolov8n.pt
+app_backup.py
+
+models/*
+!models/bird_drone_resnet50.keras
+!models/best.pt
